@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseCare — Health News</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">♥</div>
+      <span>PulseCare</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 Overview</a></li>
+      <li><a href="medicine.html">💊 Medicine</a></li>
+      <li><a href="news.html" class="active">📰 Health News</a></li>
+      <li><a href="advice.html">💡 Advice</a></li>
+      <li><a href="heartbeat.html">❤️ Heartbeat</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <div class="page-header">
+      <h1>Health News</h1>
+      <p>Curated updates on wellness, sleep science, nutrition, and movement.</p>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-outline active" data-news-filter="All">All</button>
+      <button class="btn btn-outline" data-news-filter="Nutrition">Nutrition</button>
+      <button class="btn btn-outline" data-news-filter="Sleep">Sleep</button>
+      <button class="btn btn-outline" data-news-filter="Fitness">Fitness</button>
+    </div>
+
+    <section class="grid" id="newsGrid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

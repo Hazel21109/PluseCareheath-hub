@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseCare — Health Advice</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">♥</div>
+      <span>PulseCare</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 Overview</a></li>
+      <li><a href="medicine.html">💊 Medicine</a></li>
+      <li><a href="news.html">📰 Health News</a></li>
+      <li><a href="advice.html" class="active">💡 Advice</a></li>
+      <li><a href="heartbeat.html">❤️ Heartbeat</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <div class="page-header">
+      <h1>Health Advice & Daily Habits</h1>
+      <p>Simple, everyday steps to support your energy and well-being.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Daily Wellness Checklist</h3>
+        <p style="color: var(--muted); font-size: 0.9rem; margin-top: 4px;">
+          Completed: <strong id="checklistProgressText">0%</strong>
+        </p>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="checklistProgressFill"></div>
+        </div>
+        <div id="checklistContainer"></div>
+      </div>
+
+      <div class="card">
+        <h3>Quick Wellness Tips</h3>
+        <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 14px;">
+          <div>
+            <span class="badge">Hydration</span>
+            <p>Drink water consistently throughout the day instead of waiting until you feel very thirsty.</p>
+          </div>
+          <div>
+            <span class="badge">Screen Breaks</span>
+            <p>Try the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds.</p>
+          </div>
+          <div>
+            <span class="badge">Sleep Routine</span>
+            <p>Keeping a steady bedtime and dimming bright screens before sleep helps improve rest quality.</p>
+          </div>
+          <div>
+            <span class="badge">Movement</span>
+            <p>Short walks and stretching between study or work sessions boost focus and circulation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

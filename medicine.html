@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseCare — Medicine Checker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">♥</div>
+      <span>PulseCare</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 Overview</a></li>
+      <li><a href="medicine.html" class="active">💊 Medicine</a></li>
+      <li><a href="news.html">📰 Health News</a></li>
+      <li><a href="advice.html">💡 Advice</a></li>
+      <li><a href="heartbeat.html">❤️ Heartbeat</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <div class="page-header">
+      <h1>Medicine Checker</h1>
+      <p>Browse common over-the-counter options for general information.</p>
+    </div>
+
+    <div class="disclaimer">
+      Always read the label and ask a pharmacist, doctor, or trusted adult before taking any medicine.
+    </div>
+
+    <div class="controls">
+      <input type="text" id="medSearch" class="search-input" placeholder="Search medicine or symptom (e.g., fever, allergy)..." />
+      <button class="btn btn-outline active" data-med-filter="All">All</button>
+      <button class="btn btn-outline" data-med-filter="Pain & Fever">Pain & Fever</button>
+      <button class="btn btn-outline" data-med-filter="Allergy">Allergy</button>
+      <button class="btn btn-outline" data-med-filter="Digestive">Digestive</button>
+    </div>
+
+    <section class="grid" id="medicineGrid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

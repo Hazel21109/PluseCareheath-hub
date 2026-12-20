@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseCare — Heartbeat Checker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">♥</div>
+      <span>PulseCare</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">🏠 Overview</a></li>
+      <li><a href="medicine.html">💊 Medicine</a></li>
+      <li><a href="news.html">📰 Health News</a></li>
+      <li><a href="advice.html">💡 Advice</a></li>
+      <li><a href="heartbeat.html" class="active">❤️ Heartbeat</a></li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <div class="page-header">
+      <h1>Heartbeat Checker</h1>
+      <p>Tap the heart button or press your <strong>Spacebar</strong> in rhythm with your pulse.</p>
+    </div>
+
+    <div class="disclaimer">
+      This is a manual estimation tool for educational use, not a medical device.
+    </div>
+
+    <div class="card heart-box">
+      <div class="bpm-display"><span id="bpmValue">--</span> <small style="font-size: 1.2rem; color: var(--muted);">BPM</small></div>
+      <p id="bpmStatus" style="color: var(--muted); margin-top: 4px;">Tap at least 3 times to calculate BPM</p>
+
+      <button class="heart-btn" id="heartBtn" aria-label="Tap to measure heartbeat">♥</button>
+
+      <div>
+        <button class="btn btn-outline" id="resetBpmBtn">Reset</button>
+      </div>
+
+      <canvas id="ecgCanvas" width="800" height="140"></canvas>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
